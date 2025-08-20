@@ -17,6 +17,8 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Mengaktifkan View Binding, sebuah fitur untuk menggantikan findViewById()
+    // agar akses ke Views lebih aman dan efisien
     buildFeatures {
         viewBinding = true
     }
